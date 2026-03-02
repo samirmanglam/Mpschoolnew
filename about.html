@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | M.P. Public School Navtol</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 60px; }
+.about-section.reverse { direction: rtl; }
+.about-section.reverse > * { direction: ltr; }
+.about-img-box { background: linear-gradient(135deg, var(--light), #dfe6e9); border-radius: var(--radius-lg); height: 320px; display: flex; align-items: center; justify-content: center; font-size: 90px; box-shadow: var(--shadow-lg); border: 2px solid var(--border); }
+.about-text h3 { font-family: 'Merriweather', serif; font-size: 28px; color: var(--primary); font-weight: 900; margin-bottom: 16px; }
+.about-text p { color: var(--text-light); font-size: 15px; line-height: 1.85; margin-bottom: 14px; }
+.about-list { margin: 16px 0; }
+.about-list li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 14px; color: var(--text); }
+.about-list li i { color: var(--green); margin-top: 3px; flex-shrink: 0; }
+
+.principal-section { background: linear-gradient(135deg, var(--primary), var(--dark)); border-radius: var(--radius-lg); padding: 48px; color: white; display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: start; margin: 50px 0; }
+.principal-avatar-lg { width: 160px; height: 190px; background: rgba(255,255,255,0.1); border-radius: var(--radius-lg); border: 3px solid var(--accent); display: flex; align-items: center; justify-content: center; font-size: 70px; }
+.principal-section h3 { font-family: 'Merriweather', serif; font-size: 26px; color: var(--accent); margin-bottom: 6px; }
+.principal-section .desg { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 20px; }
+.principal-section p { font-size: 15px; line-height: 1.85; color: rgba(255,255,255,0.85); margin-bottom: 14px; }
+.principal-section .quote-mark { font-size: 60px; color: var(--accent); opacity: 0.4; font-family: Georgia, serif; line-height: 1; margin-bottom: -20px; display: block; }
+
+.staff-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.staff-card { background: var(--white); border-radius: var(--radius-lg); padding: 24px 16px; text-align: center; border: 1px solid var(--border); transition: var(--transition); }
+.staff-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: var(--primary); }
+.staff-avatar { width: 70px; height: 70px; background: linear-gradient(135deg, var(--light-blue, #e3f2fd), #bbdefb); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; margin: 0 auto 14px; border: 3px solid var(--border); }
+.staff-card h4 { font-weight: 800; color: var(--primary); margin-bottom: 4px; font-size: 14px; }
+.staff-card .role { font-size: 12px; color: var(--secondary); font-weight: 600; margin-bottom: 4px; }
+.staff-card .subj { font-size: 12px; color: var(--text-light); }
+
+.mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.mission-card { padding: 32px; border-radius: var(--radius-lg); }
+.mission-card.mission { background: linear-gradient(135deg, var(--primary), #1a5276); color: white; }
+.mission-card.vision { background: linear-gradient(135deg, var(--secondary), #922b21); color: white; }
+.mission-card h3 { font-family: 'Merriweather', serif; font-size: 24px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+.mission-card p { font-size: 14px; line-height: 1.85; opacity: 0.9; }
+.mission-card ul { margin-top: 14px; }
+.mission-card ul li { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px; font-size: 14px; opacity: 0.9; }
+.mission-card ul li i { margin-top: 3px; color: var(--accent); flex-shrink: 0; }
+
+@media (max-width: 768px) {
+  .about-section { grid-template-columns: 1fr; }
+  .about-section.reverse { direction: ltr; }
+  .principal-section { grid-template-columns: 1fr; }
+  .principal-avatar-lg { width: 100px; height: 120px; font-size: 50px; }
+  .staff-grid { grid-template-columns: repeat(2, 1fr); }
+  .mission-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> About Us</div>
+    <h1>About Our School</h1>
+    <p>Learn about our history, mission, vision and the people behind MP Public School Navtol</p>
+  </div>
+</div>
+
+<section id="school">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">About <span>M.P. Public School</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-section fade-up">
+      <div class="about-img-box">🏫</div>
+      <div class="about-text">
+        <h3>Quality Education at the Heart of Murliganj</h3>
+        <p id="page-about-text">M.P. Public School Navtol is situated at Navtol Chowk, Murliganj, Madhepura, Bihar on NH 107. The school is committed to providing high-quality education to students from Pre-Primary to Senior Secondary level.</p>
+        <p>Our institution believes in nurturing every student's potential through a combination of strong academic curriculum, extracurricular activities, sports, arts and moral education. We create well-rounded individuals who are prepared for the challenges of tomorrow.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> Located at NH 107, Navtol Chowk, Murliganj</li>
+          <li><i class="fas fa-check-circle"></i> Modern infrastructure with well-equipped classrooms</li>
+          <li><i class="fas fa-check-circle"></i> Experienced and qualified teaching staff</li>
+          <li><i class="fas fa-check-circle"></i> Strong focus on both academics and co-curriculars</li>
+          <li><i class="fas fa-check-circle"></i> Safe and nurturing learning environment</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="about-section reverse fade-up">
+      <div class="about-text">
+        <h3>Our Facilities & Infrastructure</h3>
+        <p>We provide world-class facilities to ensure the best learning experience for our students. Our campus is equipped with modern technology and learning resources.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> Spacious and well-ventilated classrooms</li>
+          <li><i class="fas fa-check-circle"></i> Modern computer laboratory with internet</li>
+          <li><i class="fas fa-check-circle"></i> Well-stocked library with thousands of books</li>
+          <li><i class="fas fa-check-circle"></i> Science and language laboratories</li>
+          <li><i class="fas fa-check-circle"></i> Large sports ground for outdoor activities</li>
+          <li><i class="fas fa-check-circle"></i> CCTV surveillance for student safety</li>
+          <li><i class="fas fa-check-circle"></i> School bus transport facility</li>
+        </ul>
+      </div>
+      <div class="about-img-box">🏛️</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPAL -->
+<section id="principal" class="bg-light">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">Leadership</div>
+      <h2 class="section-title">Principal's <span>Message</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="principal-section fade-up">
+      <div>
+        <div class="principal-avatar-lg">👨‍💼</div>
+        <div style="margin-top:16px;text-align:center;">
+          <div style="font-weight:800;color:var(--accent);font-size:16px;" id="page-principal-name">Dr. [Principal Name]</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.6);margin-top:4px;">Principal</div>
+        </div>
+      </div>
+      <div>
+        <span class="quote-mark">"</span>
+        <p id="page-principal-msg">Dear Students, Parents and Well-Wishers,</p>
+        <p>It gives me immense pleasure to welcome you to M.P. Public School Navtol. Education is not just about acquiring knowledge — it's about shaping character, developing skills and building a foundation for life.</p>
+        <p>At MP Public School, we strive to create an environment where every child feels valued, challenged and inspired. Our dedicated team of teachers work tirelessly to ensure that each student reaches their full potential — academically, socially and emotionally.</p>
+        <p>We believe in a holistic approach to education that combines rigorous academics with sports, arts, moral values and life skills. Our goal is to produce not just educated individuals, but responsible and compassionate citizens who contribute positively to society.</p>
+        <p>I invite you to explore our school and discover the opportunities that await your child here at MP Public School Navtol.</p>
+        <p style="color:var(--accent);font-weight:700;margin-top:20px;">With Warm Regards,<br><span id="page-principal-sign">Dr. [Principal Name]</span><br><span style="font-size:13px;color:rgba(255,255,255,0.6);">Principal, M.P. Public School Navtol</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section id="mission">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">Our Purpose</div>
+      <h2 class="section-title">Mission & <span>Vision</span></h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="mission-grid fade-up">
+      <div class="mission-card mission">
+        <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+        <p>To provide quality education that empowers students with knowledge, skills and values to succeed in life and contribute meaningfully to society.</p>
+        <ul>
+          <li><i class="fas fa-star"></i> Academic excellence through innovative teaching</li>
+          <li><i class="fas fa-star"></i> Character building and moral education</li>
+          <li><i class="fas fa-star"></i> Inclusive and supportive learning environment</li>
+          <li><i class="fas fa-star"></i> Preparing students for future challenges</li>
+        </ul>
+      </div>
+      <div class="mission-card vision">
+        <h3><i class="fas fa-eye"></i> Our Vision</h3>
+        <p>To be the leading educational institution in Madhepura that nurtures every child to become a confident, compassionate and contributing member of society.</p>
+        <ul>
+          <li><i class="fas fa-star"></i> Every student reaching their full potential</li>
+          <li><i class="fas fa-star"></i> Creating leaders of tomorrow</li>
+          <li><i class="fas fa-star"></i> Blending tradition with modern education</li>
+          <li><i class="fas fa-star"></i> Building a community of lifelong learners</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF -->
+<section id="staff" class="bg-light">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">Our Team</div>
+      <h2 class="section-title">Meet Our <span>Staff</span></h2>
+      <div class="section-line"></div>
+      <p class="section-desc">Our dedicated team of educators committed to your child's success</p>
+    </div>
+    <div class="staff-grid">
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👨‍💼</div>
+        <h4>Dr. [Principal]</h4>
+        <div class="role">Principal</div>
+        <div class="subj">School Administration</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👩‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Vice Principal</div>
+        <div class="subj">Mathematics</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👨‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Senior Teacher</div>
+        <div class="subj">Science & Biology</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👩‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Teacher</div>
+        <div class="subj">English & Literature</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👨‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Teacher</div>
+        <div class="subj">Social Studies & History</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👩‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Teacher</div>
+        <div class="subj">Hindi & Sanskrit</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👨‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Sports Teacher</div>
+        <div class="subj">Physical Education</div>
+      </div>
+      <div class="staff-card fade-up">
+        <div class="staff-avatar">👩‍🏫</div>
+        <h4>[Teacher Name]</h4>
+        <div class="role">Teacher</div>
+        <div class="subj">Computer Science</div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:28px;color:var(--text-light);font-size:13px;">* Update staff names through Admin Panel</p>
+  </div>
+</section>
+</main>
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const info = JSON.parse(localStorage.getItem('mp_schoolInfo') || '{}');
+  if (info.principalName) {
+    ['page-principal-name','page-principal-sign'].forEach(id => {
+      const el = document.getElementById(id); if(el) el.textContent = info.principalName;
+    });
+  }
+  if (info.principalMsg) { const el = document.getElementById('page-principal-msg'); if(el) el.textContent = info.principalMsg; }
+  if (info.aboutText) { const el = document.getElementById('page-about-text'); if(el) el.textContent = info.aboutText; }
+});
+</script>
+</body>
+</html>

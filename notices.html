@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notices | M.P. Public School Navtol</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.notice-full-list { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); border: 1px solid var(--border); overflow: hidden; }
+.notice-full-head { background: linear-gradient(135deg, var(--primary), var(--dark)); color: white; padding: 18px 24px; display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; }
+.notice-full-item { padding: 16px 24px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 18px; transition: background .2s; }
+.notice-full-item:hover { background: var(--light); }
+.notice-full-item:last-child { border: none; }
+.notice-num { width: 36px; height: 36px; background: var(--light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px; color: var(--primary); flex-shrink: 0; }
+.notice-content { flex: 1; }
+.notice-content h4 { font-weight: 700; color: var(--text); margin-bottom: 5px; font-size: 14px; line-height: 1.4; }
+.notice-sidebar-box { background: var(--white); border-radius: var(--radius-lg); border: 1px solid var(--border); box-shadow: var(--shadow); overflow: hidden; position: sticky; top: 80px; }
+.notices-layout { display: grid; grid-template-columns: 1fr 280px; gap: 24px; align-items: start; }
+.filter-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.ftab { padding: 7px 16px; border-radius: 20px; border: 2px solid var(--border); background: var(--white); font-size: 12px; font-weight: 700; cursor: pointer; color: var(--text-light); transition: var(--transition); }
+.ftab.active { background: var(--primary); color: white; border-color: var(--primary); }
+@media(max-width:768px) { .notices-layout { grid-template-columns: 1fr; } .notice-sidebar-box { position: static; } }
+</style>
+</head>
+<body>
+<main>
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="../index.html">Home</a> <i class="fas fa-chevron-right"></i> Notices</div>
+    <h1>Notice Board</h1>
+    <p>All official notices, circulars and important announcements</p>
+  </div>
+</div>
+<section>
+  <div class="container">
+    <div class="notices-layout">
+      <div>
+        <div class="filter-tabs">
+          <button class="ftab active">All Notices</button>
+          <button class="ftab">Academic</button>
+          <button class="ftab">Admission</button>
+          <button class="ftab">Events</button>
+          <button class="ftab">Fees</button>
+        </div>
+        <div class="notice-full-list">
+          <div class="notice-full-head"><i class="fas fa-clipboard-list"></i> All Notices & Circulars</div>
+          <div id="noticeFullContainer"><!-- Rendered by JS --></div>
+        </div>
+      </div>
+      <div class="notice-sidebar-box">
+        <div style="background:linear-gradient(135deg,var(--secondary),#c0392b);color:white;padding:14px 18px;font-weight:800;font-size:14px;display:flex;align-items:center;gap:8px;"><i class="fas fa-phone"></i> School Contact</div>
+        <div style="padding:18px;">
+          <div style="font-size:13px;color:var(--text-light);display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;gap:8px;"><i class="fas fa-phone" style="color:var(--primary);width:16px;margin-top:2px;"></i><span>6200423348</span></div>
+            <div style="display:flex;gap:8px;"><i class="fas fa-phone" style="color:var(--primary);width:16px;margin-top:2px;"></i><span>6205877544</span></div>
+            <div style="display:flex;gap:8px;"><i class="fas fa-envelope" style="color:var(--primary);width:16px;margin-top:2px;"></i><span>mpclasses9@gmail.com</span></div>
+          </div>
+          <a href="https://wa.me/916200423348" target="_blank" class="btn btn-secondary" style="width:100%;justify-content:center;margin-top:14px;font-size:13px;"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+<script>
+// Override renderNotices for full page
+function renderNotices() {
+  const c1 = document.getElementById('noticeContainer');
+  const c2 = document.getElementById('noticeFullContainer');
+  const notices = getData('notices', defaultNotices());
+  const itemHTML = n => `
+    <div class="notice-full-item">
+      <div class="notice-num">${notices.indexOf(n)+1}</div>
+      <div class="notice-content">
+        <h4>${n.title}</h4>
+        <div class="notice-meta">
+          <span class="badge badge-date">${formatDate(n.date)}</span>
+          ${n.isNew ? '<span class="badge badge-new">NEW</span>' : ''}
+        </div>
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button style="background:var(--light);border:1px solid var(--border);border-radius:6px;padding:6px 10px;font-size:12px;cursor:pointer;" title="Download"><i class="fas fa-download" style="color:var(--primary);"></i></button>
+      </div>
+    </div>`;
+  if (c1) c1.innerHTML = notices.slice(0,5).map(n => `<div class="notice-item"><h4>${n.title}</h4><div class="notice-meta"><span class="badge badge-date">${formatDate(n.date)}</span>${n.isNew?'<span class="badge badge-new">NEW</span>':''}</div></div>`).join('');
+  if (c2) c2.innerHTML = notices.map(itemHTML).join('');
+}
+</script>
+</body>
+</html>

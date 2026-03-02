@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fee Structure | M.P. Public School Navtol</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.fee-table-wrap { background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow); border: 1px solid var(--border); overflow: hidden; margin-bottom: 30px; }
+.fee-table-title { background: linear-gradient(135deg, var(--primary), var(--dark)); color: white; padding: 16px 24px; font-weight: 800; font-size: 15px; display: flex; align-items: center; gap: 10px; }
+table { width: 100%; border-collapse: collapse; }
+th { background: var(--light); color: var(--primary); font-size: 13px; font-weight: 800; padding: 13px 18px; text-align: left; letter-spacing: 0.4px; border-bottom: 2px solid var(--border); }
+td { padding: 12px 18px; font-size: 14px; color: var(--text); border-bottom: 1px solid var(--border); }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: var(--light); }
+.fee-amount { font-weight: 800; color: var(--primary); }
+.fee-total td { background: linear-gradient(135deg, rgba(10,61,98,0.06), rgba(10,61,98,0.1)); font-weight: 800; color: var(--primary); font-size: 15px; }
+.fee-note { background: #fff3e0; border: 1px solid #ffcc80; border-radius: var(--radius); padding: 16px 20px; margin-bottom: 24px; }
+.fee-note h4 { color: #e65100; margin-bottom: 8px; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.fee-note ul { margin-left: 18px; }
+.fee-note ul li { font-size: 13px; color: var(--text-light); margin-bottom: 5px; line-height: 1.6; }
+.class-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.ctab { padding: 8px 18px; border-radius: 20px; border: 2px solid var(--border); background: var(--white); font-size: 13px; font-weight: 700; cursor: pointer; color: var(--text-light); transition: var(--transition); }
+.ctab.active { background: var(--primary); color: white; border-color: var(--primary); }
+.ctab:hover:not(.active) { border-color: var(--primary); color: var(--primary); }
+.fee-section { display: none; } .fee-section.active { display: block; }
+@media(max-width:768px) { td, th { padding: 10px 12px; font-size: 13px; } }
+</style>
+</head>
+<body>
+<main>
+<div class="page-hero">
+  <div class="container page-hero-inner">
+    <div class="breadcrumb"><a href="../index.html">Home</a> <i class="fas fa-chevron-right"></i> Fee Structure</div>
+    <h1>Fee Structure</h1>
+    <p>Academic Year 2026-27 — Transparent and affordable fee structure</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">Fees 2026-27</div>
+      <h2 class="section-title">Transparent <span>Fee Structure</span></h2>
+      <div class="section-line"></div>
+      <p class="section-desc">We believe in complete transparency. All fees are clearly mentioned below.</p>
+    </div>
+
+    <div class="fee-note fade-up">
+      <h4><i class="fas fa-info-circle"></i> Important Notes</h4>
+      <ul>
+        <li>Fees are subject to revision for the next academic year. Check for updated fee charts.</li>
+        <li>Fee must be submitted by the 10th of every month. Late fee: ₹50 per month.</li>
+        <li>Fee can be paid at school office or via online transfer. Ask admin for bank details.</li>
+        <li>Admission fee is a one-time non-refundable charge.</li>
+        <li>Annual charges include: Exam fee, library, sports, magazine and lab charges.</li>
+        <li>For fee concession/scholarship, contact the Principal's office.</li>
+      </ul>
+    </div>
+
+    <div class="class-tabs fade-up">
+      <button class="ctab active" onclick="showFee(this,'fee-pp')">Pre-Primary</button>
+      <button class="ctab" onclick="showFee(this,'fee-1to5')">Class I–V</button>
+      <button class="ctab" onclick="showFee(this,'fee-6to8')">Class VI–VIII</button>
+      <button class="ctab" onclick="showFee(this,'fee-9to10')">Class IX–X</button>
+      <button class="ctab" onclick="showFee(this,'fee-11to12')">Class XI–XII</button>
+    </div>
+
+    <!-- Pre-Primary -->
+    <div class="fee-section active" id="fee-pp">
+      <div class="fee-table-wrap fade-up">
+        <div class="fee-table-title"><i class="fas fa-child"></i> Pre-Primary (Nursery, LKG, UKG) — Fee Chart</div>
+        <table>
+          <thead><tr><th>Fee Head</th><th>Monthly (₹)</th><th>Quarterly (₹)</th><th>Annual (₹)</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td class="fee-amount">600</td><td class="fee-amount">1,800</td><td class="fee-amount">7,200</td></tr>
+            <tr><td>Admission Fee (One-time)</td><td>—</td><td>—</td><td class="fee-amount">1,500</td></tr>
+            <tr><td>Annual Charges</td><td>—</td><td>—</td><td class="fee-amount">1,200</td></tr>
+            <tr><td>Smart Class / Activity Fee</td><td class="fee-amount">100</td><td class="fee-amount">300</td><td class="fee-amount">1,200</td></tr>
+            <tr class="fee-total"><td><strong>Total (excl. Admission)</strong></td><td><strong>700</strong></td><td><strong>2,100</strong></td><td><strong>9,600</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Class I-V -->
+    <div class="fee-section" id="fee-1to5">
+      <div class="fee-table-wrap fade-up">
+        <div class="fee-table-title"><i class="fas fa-book"></i> Class I to V — Fee Chart</div>
+        <table>
+          <thead><tr><th>Fee Head</th><th>Monthly (₹)</th><th>Quarterly (₹)</th><th>Annual (₹)</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td class="fee-amount">800</td><td class="fee-amount">2,400</td><td class="fee-amount">9,600</td></tr>
+            <tr><td>Admission Fee (One-time)</td><td>—</td><td>—</td><td class="fee-amount">1,500</td></tr>
+            <tr><td>Annual Charges (Exam+Library+Sports)</td><td>—</td><td>—</td><td class="fee-amount">1,800</td></tr>
+            <tr><td>Computer / Lab Fee</td><td class="fee-amount">100</td><td class="fee-amount">300</td><td class="fee-amount">1,200</td></tr>
+            <tr class="fee-total"><td><strong>Total (excl. Admission)</strong></td><td><strong>900</strong></td><td><strong>2,700</strong></td><td><strong>12,600</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Class VI-VIII -->
+    <div class="fee-section" id="fee-6to8">
+      <div class="fee-table-wrap fade-up">
+        <div class="fee-table-title"><i class="fas fa-book-open"></i> Class VI to VIII — Fee Chart</div>
+        <table>
+          <thead><tr><th>Fee Head</th><th>Monthly (₹)</th><th>Quarterly (₹)</th><th>Annual (₹)</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td class="fee-amount">1,000</td><td class="fee-amount">3,000</td><td class="fee-amount">12,000</td></tr>
+            <tr><td>Admission Fee (One-time)</td><td>—</td><td>—</td><td class="fee-amount">2,000</td></tr>
+            <tr><td>Annual Charges (Exam+Library+Sports+Mag)</td><td>—</td><td>—</td><td class="fee-amount">2,400</td></tr>
+            <tr><td>Science Lab Fee</td><td class="fee-amount">150</td><td class="fee-amount">450</td><td class="fee-amount">1,800</td></tr>
+            <tr><td>Computer / Smart Class</td><td class="fee-amount">150</td><td class="fee-amount">450</td><td class="fee-amount">1,800</td></tr>
+            <tr class="fee-total"><td><strong>Total (excl. Admission)</strong></td><td><strong>1,300</strong></td><td><strong>3,900</strong></td><td><strong>18,000</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Class IX-X -->
+    <div class="fee-section" id="fee-9to10">
+      <div class="fee-table-wrap fade-up">
+        <div class="fee-table-title"><i class="fas fa-graduation-cap"></i> Class IX to X — Fee Chart</div>
+        <table>
+          <thead><tr><th>Fee Head</th><th>Monthly (₹)</th><th>Quarterly (₹)</th><th>Annual (₹)</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td class="fee-amount">1,300</td><td class="fee-amount">3,900</td><td class="fee-amount">15,600</td></tr>
+            <tr><td>Admission Fee (One-time)</td><td>—</td><td>—</td><td class="fee-amount">2,500</td></tr>
+            <tr><td>Annual Charges (Board+Exam+Sports+Library)</td><td>—</td><td>—</td><td class="fee-amount">3,000</td></tr>
+            <tr><td>Science / Computer Lab</td><td class="fee-amount">200</td><td class="fee-amount">600</td><td class="fee-amount">2,400</td></tr>
+            <tr class="fee-total"><td><strong>Total (excl. Admission)</strong></td><td><strong>1,500</strong></td><td><strong>4,500</strong></td><td><strong>21,000</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Class XI-XII -->
+    <div class="fee-section" id="fee-11to12">
+      <div class="fee-table-wrap fade-up">
+        <div class="fee-table-title"><i class="fas fa-university"></i> Class XI to XII — Fee Chart</div>
+        <table>
+          <thead><tr><th>Fee Head</th><th>Stream</th><th>Monthly (₹)</th><th>Annual (₹)</th></tr></thead>
+          <tbody>
+            <tr><td>Tuition Fee</td><td>Science</td><td class="fee-amount">1,800</td><td class="fee-amount">21,600</td></tr>
+            <tr><td>Tuition Fee</td><td>Commerce</td><td class="fee-amount">1,500</td><td class="fee-amount">18,000</td></tr>
+            <tr><td>Tuition Fee</td><td>Arts</td><td class="fee-amount">1,200</td><td class="fee-amount">14,400</td></tr>
+            <tr><td>Admission Fee (One-time)</td><td>All</td><td>—</td><td class="fee-amount">3,000</td></tr>
+            <tr><td>Annual Charges (Board+Practical+Library)</td><td>All</td><td>—</td><td class="fee-amount">4,000</td></tr>
+            <tr><td>Lab Practical Fee</td><td>Science only</td><td class="fee-amount">300</td><td class="fee-amount">3,600</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Transport -->
+    <div class="fee-table-wrap fade-up">
+      <div class="fee-table-title"><i class="fas fa-bus"></i> Transport Fee (Optional)</div>
+      <table>
+        <thead><tr><th>Route / Area</th><th>Monthly Fee (₹)</th><th>Annual Fee (₹)</th></tr></thead>
+        <tbody>
+          <tr><td>Murliganj Local (0–3 km)</td><td class="fee-amount">300</td><td class="fee-amount">3,000</td></tr>
+          <tr><td>Nearby Villages (3–8 km)</td><td class="fee-amount">500</td><td class="fee-amount">5,000</td></tr>
+          <tr><td>Outer Areas (8–15 km)</td><td class="fee-amount">700</td><td class="fee-amount">7,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:linear-gradient(135deg,var(--primary),var(--dark));border-radius:var(--radius-lg);padding:36px;text-align:center;color:white;" class="fade-up">
+      <h3 style="font-family:'Merriweather',serif;font-size:24px;margin-bottom:10px;">Need Help with Fees?</h3>
+      <p style="opacity:0.8;margin-bottom:20px;">Contact us for scholarship, concession or fee installment options</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="contact.html" class="btn btn-accent"><i class="fas fa-phone"></i> Contact Office</a>
+        <a href="https://wa.me/916200423348" target="_blank" class="btn btn-outline-white"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+<script>
+function showFee(btn, id) {
+  document.querySelectorAll('.ctab').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.fee-section').forEach(s => s.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+// Fix paths for pages folder
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[href="index.html"]').forEach(a => a.href = '../index.html');
+  document.querySelectorAll('[href="about.html"]').forEach(a => a.href = 'about.html');
+  document.querySelectorAll('[href="admission.html"]').forEach(a => a.href = 'admission.html');
+  document.querySelectorAll('[href="fee.html"]').forEach(a => a.href = 'fee.html');
+  document.querySelectorAll('[href="gallery.html"]').forEach(a => a.href = 'gallery.html');
+  document.querySelectorAll('[href="notices.html"]').forEach(a => a.href = 'notices.html');
+  document.querySelectorAll('[href="contact.html"]').forEach(a => a.href = 'contact.html');
+  document.querySelectorAll('[href="academics.html"]').forEach(a => a.href = 'academics.html');
+});
+</script>
+</body>
+</html>
